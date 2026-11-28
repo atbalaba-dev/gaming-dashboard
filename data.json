@@ -1,14 +1,5 @@
 [
   {
-    "id": "g4a-202611",
-    "game": "Genshin",
-    "title": "Spiral Abyss - monthly reset",
-    "start": "2026-10-16",
-    "end": "2026-11-16",
-    "desc": "Superconduct/Stellar-Conduct modifier. Resets monthly on the 16th. Your usual pace: start ~3-4 days after reset.",
-    "type": "cycle"
-  },
-  {
     "id": "o3-202610",
     "game": "Outlast",
     "title": "Escape the Facility ends",
@@ -24,15 +15,6 @@
     "start": "2026-11-04",
     "end": "2026-12-16",
     "desc": "7.2 main event, x920 reward icon. Genshin-builds timeline: ends Dec 16 5:59 AM Manila, so the last active day is Dec 15.",
-    "type": "event"
-  },
-  {
-    "id": "g24-202611",
-    "game": "Genshin",
-    "title": "Trial of the Usurper ends",
-    "start": "2026-11-16",
-    "end": "2026-11-27",
-    "desc": "Community event, x40 reward icon. From the official 7.2 event calendar (dates in Manila time).",
     "type": "event"
   },
   {
@@ -63,15 +45,6 @@
     "type": "event"
   },
   {
-    "id": "g19-202611",
-    "game": "Genshin",
-    "title": "Stygian Onslaught - Disturbance Outbreak",
-    "start": "2026-11-11",
-    "end": "2026-11-21",
-    "desc": "Confirmed by the official 7.2 calendar: Stygian cycle runs Nov 11 to Dec 15. Only the first 10 days matter (Dire Prestige rewards), so the outbreak is Nov 11 to Nov 20.",
-    "type": "event"
-  },
-  {
     "id": "g4b-202611",
     "game": "Genshin",
     "title": "Imaginarium Theater - monthly reset",
@@ -88,24 +61,6 @@
     "end": "2026-12-16",
     "desc": "Resets monthly on the 16th. Your usual pace: start ~3-4 days after reset.",
     "type": "cycle"
-  },
-  {
-    "id": "gb2-202611",
-    "game": "Genshin (Gacha Banner)",
-    "title": "Mitya banner (new 5-star)",
-    "start": "2026-11-04",
-    "end": "2026-11-25",
-    "desc": "7.2 Phase 1, 'Myriad Patterns Unfold'. 4-star Valeriy. Banner dates from Game8, times not listed, verify in-game. ",
-    "type": "banner"
-  },
-  {
-    "id": "gb3-202611",
-    "game": "Genshin (Gacha Banner)",
-    "title": "Furina banner (rerun)",
-    "start": "2026-11-04",
-    "end": "2026-11-25",
-    "desc": "7.2 Phase 1, 'Chanson of Many Waters'. 4-star Valeriy. Banner dates from Game8, times not listed, verify in-game. ",
-    "type": "banner"
   },
   {
     "id": "gb4-202611",
@@ -205,5 +160,23 @@
     "end": "2027-01-27",
     "desc": "Rift Pass runs Oct 6 2026 to Jan 26 2027 per dbdvault. Reminder only, tiers are lost after close. Check the in-game timer.",
     "type": "event"
+  },
+  {
+    "id": "wb6-202611",
+    "game": "WWM (Gacha Outfit)",
+    "title": "Flowing Clarity draw (Luminous Tides set + Lucent Ripples hairstyle)",
+    "start": "2026-11-13",
+    "end": "2026-12-07",
+    "desc": "Special draw using Celestial Bloom Sprigs. Official post: Nov 13 23:00 to Dec 7 04:59:59 (UTC+8), so the last day is Dec 6. Rewards are bound. Unused Sprigs convert to Lingering Melody: Bound when it ends. Last week check: Nov 30. Verify the timer in-game.",
+    "type": "banner"
+  },
+  {
+    "id": "g4b-202612",
+    "game": "Genshin",
+    "title": "Imaginarium Theater - monthly reset",
+    "start": "2026-12-01",
+    "end": "2027-01-01",
+    "desc": "Resets monthly on the 1st (4 AM Manila). Your usual pace: start ~3-4 days after reset.",
+    "type": "cycle"
   }
 ]
