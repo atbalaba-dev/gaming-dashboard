@@ -557,8 +557,18 @@ function renderTimeline() {
 
   var GAME_PRIORITY = ["Genshin", "Genshin (Gacha Banner)", "WWM", "WWM (Gacha Outfit)", "DBD", "Outlast", "Pokopia", "MH Wilds", "Backlog"];
 
+  function parseLocal(str) {
+    var p = str.split('-');
+    return new Date(+p[0], +p[1] - 1, +p[2]);
+  }
+  function lastActiveDay(ev) {
+    var e = parseLocal(ev.end);
+    e.setDate(e.getDate() - 1);
+    return e;
+  }
+
   var events = getMergedEvents().filter(function(ev) {
-    return new Date(ev.end) >= monthStart && new Date(ev.start) <= monthEnd;
+    return lastActiveDay(ev) >= monthStart && parseLocal(ev.start) <= monthEnd;
   }).sort(function(a, b) {
     var pa = GAME_PRIORITY.indexOf(a.game);
     var pb = GAME_PRIORITY.indexOf(b.game);
@@ -587,9 +597,8 @@ function renderTimeline() {
 
   var rows = events.map(function(ev) {
     var color = COLORS[ev.game] || 'var(--backlog)';
-    var realEnd = new Date(ev.end);
-    realEnd.setDate(realEnd.getDate() - 1);
-    var evStart = new Date(ev.start) < monthStart ? monthStart : new Date(ev.start);
+    var realEnd = lastActiveDay(ev);
+    var evStart = parseLocal(ev.start) < monthStart ? monthStart : parseLocal(ev.start);
     var evEndRaw = realEnd > monthEnd ? monthEnd : realEnd;
     var startDay = evStart.getDate();
     var endDay = evEndRaw.getDate();
