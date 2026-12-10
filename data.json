@@ -1,14 +1,5 @@
 [
   {
-    "id": "o3-202610",
-    "game": "Outlast",
-    "title": "Escape the Facility ends",
-    "start": "2026-10-21",
-    "end": "2026-12-09",
-    "desc": "Community event. Confirmed in-game Oct 26 06:47 Manila: 43 days left, so it ends Dec 8 (about 10-11 PM Manila, Outlast uses ET). Objectives and rewards not announced.",
-    "type": "event"
-  },
-  {
     "id": "g22-202611",
     "game": "Genshin",
     "title": "The Grand Defense: Defy the Unjust Judgment ends",
@@ -18,40 +9,13 @@
     "type": "event"
   },
   {
-    "id": "g25-202611",
-    "game": "Genshin",
-    "title": "Stress Block Smashing Project ends",
-    "start": "2026-11-20",
-    "end": "2026-12-01",
-    "desc": "x420 reward icon. From the official 7.2 event calendar (dates in Manila time).",
-    "type": "event"
-  },
-  {
-    "id": "g26-202611",
-    "game": "Genshin",
-    "title": "Frames of Fierce Splendor ends",
-    "start": "2026-11-27",
-    "end": "2026-12-08",
-    "desc": "x420 reward icon. From the official 7.2 event calendar (dates in Manila time).",
-    "type": "event"
-  },
-  {
     "id": "g27-202612",
     "game": "Genshin",
     "title": "Ley Line Overflow ends",
     "start": "2026-12-07",
-    "end": "2026-12-15",
-    "desc": "Double rewards event. From the official 7.2 event calendar (dates in Manila time).",
+    "end": "2026-12-14",
+    "desc": "Double rewards event. Genshin-builds timeline: Dec 7 4:00 AM to Dec 14 3:59 AM Manila, so the last day is Dec 13.",
     "type": "event"
-  },
-  {
-    "id": "g4b-202611",
-    "game": "Genshin",
-    "title": "Imaginarium Theater - monthly reset",
-    "start": "2026-11-01",
-    "end": "2026-12-01",
-    "desc": "Resets monthly on the 1st. Your usual pace: start ~3-4 days after reset.",
-    "type": "cycle"
   },
   {
     "id": "g4a-202612",
@@ -117,15 +81,6 @@
     "type": "banner"
   },
   {
-    "id": "wb5-202610",
-    "game": "WWM (Gacha Outfit)",
-    "title": "Forged in Fire outfit (exchange only)",
-    "start": "2026-10-26",
-    "end": "2026-12-02",
-    "desc": "In-game timer on Oct 26 07:19 Manila. WWM items end about 5 AM, verify. Showed 36d, so it ends about Dec 2 5 AM (last day Dec 1). Start date unknown. Last week check: Nov 25.",
-    "type": "banner"
-  },
-  {
     "id": "gat-202611",
     "game": "Genshin",
     "title": "Artifact Transmuter - Sanctifying Elixir (7.2 cycle)",
@@ -133,24 +88,6 @@
     "end": "2026-12-16",
     "desc": "One extractable Sanctifying Elixir per version cycle. This cycle starts with 7.2 and resets with 7.3 (about Dec 16, verify in-game). Use it before then.",
     "type": "cycle"
-  },
-  {
-    "id": "p3-202611",
-    "game": "Pokopia",
-    "title": "Apples to Applin ends",
-    "start": "2026-11-16",
-    "end": "2026-12-01",
-    "desc": "Nov 16 5:00 AM to Dec 1 4:59 AM local, so the last day is Nov 30.",
-    "type": "event"
-  },
-  {
-    "id": "o4-202610",
-    "game": "Outlast",
-    "title": "Geister event ends (tokens forfeited)",
-    "start": "2026-10-21",
-    "end": "2026-12-09",
-    "desc": "Season 7.2 limited-time event. Spend Event Tokens in the Geister Catalog before Dec 8 10 AM ET (11 PM Manila). Unused tokens are forfeited. Start date is the patch date, verify.",
-    "type": "event"
   },
   {
     "id": "d7-202610",
@@ -162,15 +99,6 @@
     "type": "event"
   },
   {
-    "id": "wb6-202611",
-    "game": "WWM (Gacha Outfit)",
-    "title": "Flowing Clarity draw (Luminous Tides set + Lucent Ripples hairstyle)",
-    "start": "2026-11-13",
-    "end": "2026-12-07",
-    "desc": "Special draw using Celestial Bloom Sprigs. Official post: Nov 13 23:00 to Dec 7 04:59:59 (UTC+8), so the last day is Dec 6. Rewards are bound. Unused Sprigs convert to Lingering Melody: Bound when it ends. Last week check: Nov 30. Verify the timer in-game.",
-    "type": "banner"
-  },
-  {
     "id": "g4b-202612",
     "game": "Genshin",
     "title": "Imaginarium Theater - monthly reset",
@@ -178,5 +106,113 @@
     "end": "2027-01-01",
     "desc": "Resets monthly on the 1st (4 AM Manila). Your usual pace: start ~3-4 days after reset.",
     "type": "cycle"
+  },
+  {
+    "id": "g29-202612",
+    "game": "Genshin",
+    "title": "Tsaritsa's Call to Arms ends",
+    "start": "2026-12-16",
+    "end": "2026-12-22",
+    "desc": "Community event, x40 reward icon. From the official 7.3 event calendar (dates in Manila time). Starts with the 7.3 update (expected Dec 16).",
+    "type": "event"
+  },
+  {
+    "id": "g28-202612",
+    "game": "Genshin",
+    "title": "A Study in Divergence ends",
+    "start": "2026-12-18",
+    "end": "2026-12-29",
+    "desc": "x420 reward icon. From the official 7.3 event calendar (dates in Manila time). ",
+    "type": "event"
+  },
+  {
+    "id": "g30-202612",
+    "game": "Genshin",
+    "title": "Stygian Onslaught - Disturbance Outbreak",
+    "start": "2026-12-23",
+    "end": "2027-01-02",
+    "desc": "Official 7.3 calendar: the Stygian cycle runs Dec 23 to Jan 26. Only the first 10 days matter (Dire Prestige rewards), so the outbreak is Dec 23 to Jan 1.",
+    "type": "event"
+  },
+  {
+    "id": "g32-202612",
+    "game": "Genshin",
+    "title": "New Year's Blessings From the Land of Snow ends",
+    "start": "2026-12-28",
+    "end": "2027-01-05",
+    "desc": "Community event. From the official 7.3 event calendar (dates in Manila time). ",
+    "type": "event"
+  },
+  {
+    "id": "g31-202612",
+    "game": "Genshin",
+    "title": "The Wind's Refrain, the Flower's Name ends",
+    "start": "2026-12-31",
+    "end": "2027-01-19",
+    "desc": "7.3 main event, x920 reward icon. From the official 7.3 event calendar (dates in Manila time). ",
+    "type": "event"
+  },
+  {
+    "id": "g33-202701",
+    "game": "Genshin",
+    "title": "Strategic Planning: Insightful Inquiry ends",
+    "start": "2027-01-08",
+    "end": "2027-01-19",
+    "desc": "x420 reward icon. From the official 7.3 event calendar (dates in Manila time). ",
+    "type": "event"
+  },
+  {
+    "id": "g4a-202701",
+    "game": "Genshin",
+    "title": "Spiral Abyss - monthly reset",
+    "start": "2026-12-16",
+    "end": "2027-01-16",
+    "desc": "Resets monthly on the 16th (4 AM Manila). Your usual pace: start ~3-4 days after reset.",
+    "type": "cycle"
+  },
+  {
+    "id": "gat-202612",
+    "game": "Genshin",
+    "title": "Artifact Transmuter - Sanctifying Elixir (7.3 cycle)",
+    "start": "2026-12-16",
+    "end": "2027-01-27",
+    "desc": "One extractable Sanctifying Elixir per version cycle. This cycle starts with 7.3 and resets with 7.4 (about Jan 27, leak-based, verify in-game). Use it before then.",
+    "type": "cycle"
+  },
+  {
+    "id": "o5-202612",
+    "game": "Outlast",
+    "title": "Winter Kills event ends (tokens forfeited)",
+    "start": "2026-12-08",
+    "end": "2027-01-20",
+    "desc": "Season 8 limited-time and community event. Spend Event Tokens in the Winter Kills Catalog before Jan 19 10 AM ET (11 PM Manila). Unused tokens are forfeited.",
+    "type": "event"
+  },
+  {
+    "id": "d8-202612",
+    "game": "DBD",
+    "title": "Bone Chill ends",
+    "start": "2026-12-08",
+    "end": "2027-01-06",
+    "desc": "Annual winter event. dbdvault: Dec 8 to Jan 5, ends 11:00 AM ET, which is Jan 6 12:00 AM Manila, so the last day is Jan 5.",
+    "type": "event"
+  },
+  {
+    "id": "d9-202701",
+    "game": "DBD",
+    "title": "Chaos Shuffle (modifier event, verify dates)",
+    "start": "2027-01-12",
+    "end": "2027-01-20",
+    "desc": "dbdvault lists Jan 12 to Jan 19, no times. DBD uses ET, so verify the in-game timer when it starts.",
+    "type": "event"
+  },
+  {
+    "id": "p4-202612",
+    "game": "Pokopia",
+    "title": "Delibird's Gift Swap ends",
+    "start": "2026-12-11",
+    "end": "2027-01-10",
+    "desc": "Dec 11 5:00 AM to Jan 10 4:59 AM local, so the last day is Jan 9. Two event phases, dates not listed. Unclear if this is free or paid DLC, verify.",
+    "type": "event"
   }
 ]
