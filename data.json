@@ -63,15 +63,6 @@
     "type": "banner"
   },
   {
-    "id": "wb3-202610",
-    "game": "WWM (Gacha Outfit)",
-    "title": "Veil of Lotus outfit",
-    "start": "2026-10-26",
-    "end": "2027-01-13",
-    "desc": "In-game timer on Oct 26 07:19 Manila. WWM items end about 5 AM, verify. Showed 78d, so it ends about Jan 13 5 AM (last day Jan 12). Not exchange only, comes from the draw. Start date unknown. Last week check: Jan 5.",
-    "type": "banner"
-  },
-  {
     "id": "wb4-202610",
     "game": "WWM (Gacha Outfit)",
     "title": "Bane of Life outfit (exchange only)",
@@ -198,15 +189,6 @@
     "type": "event"
   },
   {
-    "id": "d9-202701",
-    "game": "DBD",
-    "title": "Chaos Shuffle (modifier event, verify dates)",
-    "start": "2027-01-12",
-    "end": "2027-01-20",
-    "desc": "dbdvault lists Jan 12 to Jan 19, no times. DBD uses ET, so verify the in-game timer when it starts.",
-    "type": "event"
-  },
-  {
     "id": "p4-202612",
     "game": "Pokopia",
     "title": "Delibird's Gift Swap ends",
@@ -232,5 +214,59 @@
     "end": "2027-01-06",
     "desc": "7.3 Phase 1, new 5-star. Expected Dec 16 to Jan 5 (Phase 2 starts Jan 6), times not listed, verify in-game. ",
     "type": "banner"
+  },
+  {
+    "id": "w1-202612",
+    "game": "WWM",
+    "title": "Sheathbound",
+    "start": "2026-12-11",
+    "end": "2027-01-14",
+    "desc": "In-game timer showed 34d 2h on Dec 11 02:04 Manila. WWM items end about 5 AM, verify. Last day Jan 13.",
+    "type": "event"
+  },
+  {
+    "id": "w2-202612",
+    "game": "WWM",
+    "title": "A Year Encountered",
+    "start": "2026-12-11",
+    "end": "2027-01-14",
+    "desc": "In-game timer showed 34d 2h on Dec 11 02:04 Manila. WWM items end about 5 AM, verify. Last day Jan 13.",
+    "type": "event"
+  },
+  {
+    "id": "w3-202612",
+    "game": "WWM",
+    "title": "Jianghu Tactics",
+    "start": "2026-12-11",
+    "end": "2027-01-14",
+    "desc": "In-game timer showed 34d 2h on Dec 11 02:04 Manila. WWM items end about 5 AM, verify. Last day Jan 13.",
+    "type": "event"
+  },
+  {
+    "id": "w4-202612",
+    "game": "WWM",
+    "title": "Revisit",
+    "start": "2026-12-11",
+    "end": "2027-01-01",
+    "desc": "In-game timer showed 21d 2h on Dec 11 02:04 Manila. WWM items end about 5 AM, verify. Last day Dec 31.",
+    "type": "event"
+  },
+  {
+    "id": "w5-202612",
+    "game": "WWM",
+    "title": "Goose Greeting",
+    "start": "2026-12-11",
+    "end": "2027-01-07",
+    "desc": "In-game timer showed 27d 2h on Dec 11 02:04 Manila. WWM items end about 5 AM, verify. Last day Jan 6.",
+    "type": "event"
+  },
+  {
+    "id": "w6-202612",
+    "game": "WWM",
+    "title": "Escape from Wind-kov",
+    "start": "2026-12-11",
+    "end": "2027-01-07",
+    "desc": "In-game timer showed 27d 2h on Dec 11 02:04 Manila. WWM items end about 5 AM, verify. Last day Jan 6.",
+    "type": "event"
   }
 ]
