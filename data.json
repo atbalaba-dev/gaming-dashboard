@@ -191,10 +191,10 @@
   {
     "id": "px1-202612",
     "game": "PoE2",
-    "title": "Free Conquerors of Wraeclast Mystery Box (claim in shop)",
-    "start": "2026-12-24",
-    "end": "2027-01-09",
-    "desc": "Open the in-game shop once to get it. Account must be older than Dec 24, one per account. Ends Jan 8 2:00 AM PST, which is Jan 8 6:00 PM Manila. May take about 30 min to appear.",
+    "title": "Conquerors of Wraeclast Mystery Box on sale (league length indicator)",
+    "start": "2026-12-11",
+    "end": "2027-04-12",
+    "desc": "Free box already claimed. The paid box (50 points) goes off sale when the league wraps up, so it is the league timer. GGG gave no end date, so this end date is a rough 4 month placeholder, not an announcement. Check the shop on each refresh and update when the box is removed or an end date is posted.",
     "type": "event"
   },
   {
