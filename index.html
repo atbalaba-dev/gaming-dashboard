@@ -267,6 +267,7 @@
   </div>
 
   <div id="view-list" class="view active">
+    <div class="sort-row" id="game-row" style="flex-wrap:wrap"><span>Game</span></div>
     <div class="sort-row"><span>Show</span>
       <button class="sort-btn" id="f-all" onclick="setFilter('all')">All</button>
       <button class="sort-btn" id="f-event" onclick="setFilter('event')">Events</button>
@@ -468,6 +469,16 @@ function restoreEvent(id) {
   renderAll();
 }
 
+var GAME_ORDER = ["Genshin", "WWM", "DBD", "Outlast", "PoE2", "Pokopia", "MH Wilds", "Backlog"];
+function baseGame(g) { return String(g || '').replace(/ \(.*\)$/, ''); }
+function getGameFilter() {
+  try { return localStorage.getItem('gc_game') || 'all'; } catch (e) { return 'all'; }
+}
+function setGameFilter(g) {
+  try { localStorage.setItem('gc_game', g); } catch (e) {}
+  renderList();
+}
+
 function getSortMode() {
   try { return localStorage.getItem('gc_sort') === 'tag' ? 'tag' : 'date'; } catch (e) { return 'date'; }
 }
@@ -488,13 +499,30 @@ function renderList() {
   var today = todayStr();
   var allEvents = getMergedEvents();
   var filterMode = getFilter();
+  var gameMode = getGameFilter();
+  function gameOk(e) { return gameMode === 'all' || baseGame(e.game) === gameMode; }
   ['all','event','cycle','banner'].forEach(function(k) {
-    var n = allEvents.filter(function(e) { return e.end >= today && (k === 'all' || e.type === k); }).length;
+    var n = allEvents.filter(function(e) { return e.end >= today && gameOk(e) && (k === 'all' || e.type === k); }).length;
     var btn = document.getElementById('f-' + k);
     btn.textContent = { all: 'All', event: 'Events', cycle: 'Cycles', banner: 'Banners' }[k] + ' ' + n;
     btn.classList.toggle('active', filterMode === k);
   });
-  var events = allEvents.filter(function(e) { return filterMode === 'all' || e.type === filterMode; });
+  var gameCounts = {};
+  allEvents.forEach(function(e) {
+    if (e.end >= today && (filterMode === 'all' || e.type === filterMode)) {
+      var b = baseGame(e.game); gameCounts[b] = (gameCounts[b] || 0) + 1;
+    }
+  });
+  var gameKeys = GAME_ORDER.filter(function(g) { return gameCounts[g] || g === gameMode; });
+  Object.keys(gameCounts).forEach(function(g) { if (gameKeys.indexOf(g) === -1) gameKeys.push(g); });
+  if (gameMode !== 'all' && gameKeys.indexOf(gameMode) === -1) { gameMode = 'all'; }
+  var total = 0; Object.keys(gameCounts).forEach(function(g) { total += gameCounts[g]; });
+  document.getElementById('game-row').innerHTML = '<span>Game</span>'
+    + '<button class="sort-btn' + (gameMode === 'all' ? ' active' : '') + '" onclick="setGameFilter(\'all\')">All ' + total + '</button>'
+    + gameKeys.map(function(g) {
+        return '<button class="sort-btn' + (gameMode === g ? ' active' : '') + '" onclick="setGameFilter(\'' + g + '\')">' + g + ' ' + (gameCounts[g] || 0) + '</button>';
+      }).join('');
+  var events = allEvents.filter(function(e) { return gameOk(e) && (filterMode === 'all' || e.type === filterMode); });
 
   var TAG_ORDER = ['event', 'cycle', 'banner'];
   function tagRank(ev) { var i = TAG_ORDER.indexOf(ev.type); return i === -1 ? TAG_ORDER.length : i; }
@@ -513,7 +541,7 @@ function renderList() {
   var lastHead = null;
 
   if (sorted.length === 0) {
-    list.innerHTML = '<div class="empty">' + (filterMode === 'all' ? 'No events tracked yet. Add one above.' : 'Nothing with this tag right now.') + '</div>';
+    list.innerHTML = '<div class="empty">' + (filterMode === 'all' && gameMode === 'all' ? 'No events tracked yet. Add one above.' : 'Nothing matches these filters right now.') + '</div>';
     return;
   }
 
