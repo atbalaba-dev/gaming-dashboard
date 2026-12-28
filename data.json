@@ -193,8 +193,8 @@
     "game": "PoE2",
     "title": "Conquerors of Wraeclast Mystery Box on sale (league length indicator)",
     "start": "2026-12-11",
-    "end": "2027-04-12",
-    "desc": "Free box already claimed. The paid box (50 points) goes off sale when the league wraps up, so it is the league timer. GGG gave no end date, so this end date is a rough 4 month placeholder, not an announcement. Check the shop on each refresh and update when the box is removed or an end date is posted.",
+    "end": "2027-04-23",
+    "desc": "Free box already claimed. The paid box (50 points) goes off sale when the league wraps up, so it is the league timer. GGG gave no end date. Estimate: past PoE2 leagues ran about 133 days on average (median 132, range 102 to 165), so Dec 11 + 133 days is about Apr 23. Check the shop each refresh and update when the box is removed or an end date is posted.",
     "type": "event"
   },
   {
