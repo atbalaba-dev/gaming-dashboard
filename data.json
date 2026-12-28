@@ -259,5 +259,23 @@
     "end": "2027-01-07",
     "desc": "In-game timer on Dec 28 10:53 Manila showed 9d 18h. WWM items end about 5 AM, so the last day is Jan 6. Boost chances refresh Fridays 5 AM, so the last refresh before it ends is Fri Jan 1 (it was 0 on Dec 28).",
     "type": "event"
+  },
+  {
+    "id": "wb5-202612",
+    "game": "WWM (Gacha Outfit)",
+    "title": "Dragon's Vigil outfit",
+    "start": "2026-12-25",
+    "end": "2027-01-25",
+    "desc": "New in the Dec 25 update. In-game timer on Dec 28 10:57 Manila showed 27 days (hours not given). WWM items end about 5 AM, so the assumed end is Jan 25 5 AM (last day Jan 24), verify the hours. How to get it (free, draw or exchange) not confirmed. Last week check: Jan 18.",
+    "type": "banner"
+  },
+  {
+    "id": "wb6-202612",
+    "game": "WWM (Gacha Outfit)",
+    "title": "Spring's Harbinger outfit",
+    "start": "2026-12-25",
+    "end": "2027-01-25",
+    "desc": "New in the Dec 25 update. In-game timer on Dec 28 10:57 Manila showed 27 days (hours not given). WWM items end about 5 AM, so the assumed end is Jan 25 5 AM (last day Jan 24), verify the hours. How to get it (free, draw or exchange) not confirmed. Last week check: Jan 18.",
+    "type": "banner"
   }
 ]
