@@ -214,5 +214,50 @@
     "end": "2027-02-01",
     "desc": "January cycle, resets at 4 AM Manila on the 1st. Good time to start: Jan 4.",
     "type": "cycle"
+  },
+  {
+    "id": "w7-202612",
+    "game": "WWM",
+    "title": "Beyond the Bounds (incl. Game of Fates, Steps of Spring exchange)",
+    "start": "2026-12-25",
+    "end": "2027-01-29",
+    "desc": "In-game timer on Dec 28 10:53 Manila showed 31d 18h. WWM items end about 5 AM, so the last day is Jan 28. Steps of Spring outfit: progress was 640/2560 on Dec 28, more quests unlock in 4 days (Jan 1). Game of Fates needs the quest Mystery on the Board.",
+    "type": "event"
+  },
+  {
+    "id": "w8-202612",
+    "game": "WWM",
+    "title": "Your Legend Resounds",
+    "start": "2026-12-11",
+    "end": "2027-01-29",
+    "desc": "In-game timer on Dec 28 10:53 Manila showed 31d 18h. WWM items end about 5 AM, so the last day is Jan 28. Harmony Collection was capped at 6000/6000 on Dec 28, limit increases in 5 days.",
+    "type": "event"
+  },
+  {
+    "id": "w9-202612",
+    "game": "WWM",
+    "title": "Lord Yushan's Gifts",
+    "start": "2026-12-25",
+    "end": "2027-01-13",
+    "desc": "In-game timer on Dec 28 10:53 Manila showed 15d 18h. WWM items end about 5 AM, so the last day is Jan 12.",
+    "type": "event"
+  },
+  {
+    "id": "w10-202612",
+    "game": "WWM",
+    "title": "Tides of Qiantang",
+    "start": "2026-12-25",
+    "end": "2027-01-14",
+    "desc": "In-game timer on Dec 28 10:53 Manila showed 16d 18h. WWM items end about 5 AM, so the last day is Jan 13. Open 5 common chests.",
+    "type": "event"
+  },
+  {
+    "id": "w11-202612",
+    "game": "WWM",
+    "title": "Double Energy",
+    "start": "2026-12-25",
+    "end": "2027-01-07",
+    "desc": "In-game timer on Dec 28 10:53 Manila showed 9d 18h. WWM items end about 5 AM, so the last day is Jan 6. Boost chances refresh Fridays 5 AM, so the last refresh before it ends is Fri Jan 1 (it was 0 on Dec 28).",
+    "type": "event"
   }
 ]
