@@ -530,11 +530,13 @@ function renderList() {
   document.getElementById('sort-date').classList.toggle('active', sortMode === 'date');
   document.getElementById('sort-tag').classList.toggle('active', sortMode === 'tag');
 
+  // active today first, then not started yet, then ended
+  function stateRank(ev) { return ev.end <= today ? 2 : (ev.start > today ? 1 : 0); }
   var sorted = events.slice().sort(function(a, b) {
-    var aEnded = a.end < today ? 1 : 0;
-    var bEnded = b.end < today ? 1 : 0;
-    if (aEnded !== bEnded) return aEnded - bEnded;
+    var sa = stateRank(a), sb = stateRank(b);
+    if (sa !== sb) return sa - sb;
     if (sortMode === 'tag' && tagRank(a) !== tagRank(b)) return tagRank(a) - tagRank(b);
+    if (sa === 1 && a.start !== b.start) return new Date(a.start) - new Date(b.start);
     return new Date(a.end) - new Date(b.end);
   });
   var HEAD = { event: 'Events', cycle: 'Cycles', banner: 'Gacha banners' };
@@ -548,17 +550,19 @@ function renderList() {
   list.innerHTML = sorted.map(function(ev) {
     var headHtml = '';
     if (sortMode === 'tag' && filterMode === 'all') {
-      var headKey = (ev.end < today) ? 'ended' : (HEAD[ev.type] || 'Other');
-      if (headKey !== lastHead) { lastHead = headKey; headHtml = '<div class="group-head">' + (headKey === 'ended' ? 'Ended' : headKey) + '</div>'; }
+      var st = stateRank(ev);
+      var headKey = st === 2 ? 'ended' : (st === 1 ? 'upcoming' : (HEAD[ev.type] || 'Other'));
+      if (headKey !== lastHead) { lastHead = headKey; headHtml = '<div class="group-head">' + (headKey === 'ended' ? 'Ended' : headKey === 'upcoming' ? 'Not started yet' : headKey) + '</div>'; }
     }
     var totalDays = Math.max(1, daysBetween(ev.start, ev.end));
     var elapsed = daysBetween(ev.start, today);
     var pct = Math.max(0, Math.min(100, Math.round((elapsed / totalDays) * 100)));
     var daysLeft = daysBetween(today, ev.end) - 1;
     var ended = daysLeft < 0;
+    var startsIn = daysBetween(today, ev.start);
     var color = COLORS[ev.game] || 'var(--backlog)';
     var isLocal = !!localOverrides[ev.id];
-    var daysLabel = ended ? 'ended' : (daysLeft === 0 ? 'ends today' : daysLeft + 'd left');
+    var daysLabel = ended ? 'ended' : (startsIn > 0 ? (startsIn === 1 ? 'starts tomorrow' : 'starts in ' + startsIn + 'd') : (daysLeft === 0 ? 'ends today' : daysLeft + 'd left'));
     var typeLabel = ev.type === 'banner' ? '<span class="type-badge type-banner">Banner</span>' : ev.type === 'cycle' ? '<span class="type-badge type-cycle">Cycle</span>' : (ev.type === 'event' ? '<span class="type-badge type-event">Event</span>' : '');
 
     return headHtml + '<div class="card ' + (ended ? 'ended' : '') + '">'
