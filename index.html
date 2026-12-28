@@ -23,6 +23,7 @@
     --mhwilds: #e8813e;
     --dbd: #d9534f;
     --outlast: #9b6fc9;
+    --poe2: #c9a24b;
     --backlog: #8a8a85;
   }
   * { box-sizing: border-box; }
@@ -309,6 +310,7 @@
         <option value="MH Wilds">MH Wilds</option>
         <option value="DBD">Dead by Daylight</option>
         <option value="Outlast">Outlast Trials</option>
+        <option value="PoE2">Path of Exile 2</option>
         <option value="Backlog">Backlog / Hype</option>
       </select>
     </div>
@@ -345,6 +347,7 @@ var COLORS = {
   "MH Wilds": "var(--mhwilds)",
   "DBD": "var(--dbd)",
   "Outlast": "var(--outlast)",
+  "PoE2": "var(--poe2)",
   "Backlog": "var(--backlog)"
 };
 
@@ -427,7 +430,7 @@ function renderArchive() {
     byGame[item.game].push(item);
   });
 
-  var GAME_PRIORITY = ["Genshin", "Genshin (Gacha Banner)", "WWM", "WWM (Gacha Outfit)", "DBD", "Outlast", "Pokopia", "MH Wilds", "Backlog"];
+  var GAME_PRIORITY = ["Genshin", "Genshin (Gacha Banner)", "WWM", "WWM (Gacha Outfit)", "DBD", "Outlast", "PoE2", "Pokopia", "MH Wilds", "Backlog"];
   var games = Object.keys(byGame).sort(function(a, b) {
     var pa = GAME_PRIORITY.indexOf(a); if (pa === -1) pa = GAME_PRIORITY.length;
     var pb = GAME_PRIORITY.indexOf(b); if (pb === -1) pb = GAME_PRIORITY.length;
@@ -555,7 +558,7 @@ function renderTimeline() {
 
   document.getElementById('month-label').textContent = monthStart.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
 
-  var GAME_PRIORITY = ["Genshin", "Genshin (Gacha Banner)", "WWM", "WWM (Gacha Outfit)", "DBD", "Outlast", "Pokopia", "MH Wilds", "Backlog"];
+  var GAME_PRIORITY = ["Genshin", "Genshin (Gacha Banner)", "WWM", "WWM (Gacha Outfit)", "DBD", "Outlast", "PoE2", "Pokopia", "MH Wilds", "Backlog"];
 
   function parseLocal(str) {
     var p = str.split('-');

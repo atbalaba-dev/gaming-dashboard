@@ -1,50 +1,5 @@
 [
   {
-    "id": "g22-202611",
-    "game": "Genshin",
-    "title": "The Grand Defense: Defy the Unjust Judgment ends",
-    "start": "2026-11-04",
-    "end": "2026-12-16",
-    "desc": "7.2 main event, x920 reward icon. Genshin-builds timeline: ends Dec 16 5:59 AM Manila, so the last active day is Dec 15.",
-    "type": "event"
-  },
-  {
-    "id": "g27-202612",
-    "game": "Genshin",
-    "title": "Ley Line Overflow ends",
-    "start": "2026-12-07",
-    "end": "2026-12-14",
-    "desc": "Double rewards event. Genshin-builds timeline: Dec 7 4:00 AM to Dec 14 3:59 AM Manila, so the last day is Dec 13.",
-    "type": "event"
-  },
-  {
-    "id": "g4a-202612",
-    "game": "Genshin",
-    "title": "Spiral Abyss - monthly reset",
-    "start": "2026-11-16",
-    "end": "2026-12-16",
-    "desc": "Resets monthly on the 16th. Your usual pace: start ~3-4 days after reset.",
-    "type": "cycle"
-  },
-  {
-    "id": "gb4-202611",
-    "game": "Genshin (Gacha Banner)",
-    "title": "Zibai banner (rerun)",
-    "start": "2026-11-24",
-    "end": "2026-12-16",
-    "desc": "7.2 Phase 2, 'Harmonious Abundance'. Banner dates from Game8, times not listed, verify in-game. ",
-    "type": "banner"
-  },
-  {
-    "id": "gb5-202611",
-    "game": "Genshin (Gacha Banner)",
-    "title": "Linnea banner (rerun)",
-    "start": "2026-11-24",
-    "end": "2026-12-16",
-    "desc": "7.2 Phase 2, 'Ya-hoho! Compendium'. Banner dates from Game8, times not listed, verify in-game. ",
-    "type": "banner"
-  },
-  {
     "id": "wb1-202611",
     "game": "WWM (Gacha Outfit)",
     "title": "Wraithflame outfit",
@@ -52,33 +7,6 @@
     "end": "2027-02-01",
     "desc": "Limited outfit, Nov 1 00:00 to Feb 1 2027 04:59:59 (UTC+8) per the official post, so the last day is Jan 31. Last week check: Jan 25.",
     "type": "banner"
-  },
-  {
-    "id": "wb2-202609",
-    "game": "WWM (Gacha Outfit)",
-    "title": "Penglai's Peaks outfit (exchange only)",
-    "start": "2026-09-27",
-    "end": "2026-12-26",
-    "desc": "In-game timer on Oct 26 07:19 Manila. WWM items end about 5 AM, verify. Showed 60d, so it ends about Dec 26 5 AM (last day Dec 25). Last week check: Dec 18.",
-    "type": "banner"
-  },
-  {
-    "id": "wb4-202610",
-    "game": "WWM (Gacha Outfit)",
-    "title": "Bane of Life outfit (exchange only)",
-    "start": "2026-10-26",
-    "end": "2026-12-15",
-    "desc": "In-game timer on Oct 26 07:19 Manila. WWM items end about 5 AM, verify. Showed 49d, so it ends about Dec 15 5 AM (last day Dec 14). Start date unknown. Last week check: Dec 8.",
-    "type": "banner"
-  },
-  {
-    "id": "gat-202611",
-    "game": "Genshin",
-    "title": "Artifact Transmuter - Sanctifying Elixir (7.2 cycle)",
-    "start": "2026-11-04",
-    "end": "2026-12-16",
-    "desc": "One extractable Sanctifying Elixir per version cycle. This cycle starts with 7.2 and resets with 7.3 (about Dec 16, verify in-game). Use it before then.",
-    "type": "cycle"
   },
   {
     "id": "d7-202610",
@@ -97,15 +25,6 @@
     "end": "2027-01-01",
     "desc": "Resets monthly on the 1st (4 AM Manila). Your usual pace: start ~3-4 days after reset.",
     "type": "cycle"
-  },
-  {
-    "id": "g29-202612",
-    "game": "Genshin",
-    "title": "Tsaritsa's Call to Arms ends",
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "desc": "Community event, x40 reward icon. From the official 7.3 event calendar (dates in Manila time). Starts with the 7.3 update (expected Dec 16).",
-    "type": "event"
   },
   {
     "id": "g28-202612",
@@ -194,7 +113,7 @@
     "title": "Delibird's Gift Swap ends",
     "start": "2026-12-11",
     "end": "2027-01-10",
-    "desc": "Dec 11 5:00 AM to Jan 10 4:59 AM local, so the last day is Jan 9. Two event phases, dates not listed. Unclear if this is free or paid DLC, verify.",
+    "desc": "Part 2 is live since Dec 26 5 AM (red boxes only, white boxes no longer trade). Ends Jan 10 4:59 AM local, so the last day is Jan 9. Red gift boxes also feed the New Year fireworks launcher party.",
     "type": "event"
   },
   {
@@ -268,5 +187,32 @@
     "end": "2027-01-07",
     "desc": "In-game timer showed 27d 2h on Dec 11 02:04 Manila. WWM items end about 5 AM, verify. Last day Jan 6.",
     "type": "event"
+  },
+  {
+    "id": "px1-202612",
+    "game": "PoE2",
+    "title": "Free Conquerors of Wraeclast Mystery Box (claim in shop)",
+    "start": "2026-12-24",
+    "end": "2027-01-09",
+    "desc": "Open the in-game shop once to get it. Account must be older than Dec 24, one per account. Ends Jan 8 2:00 AM PST, which is Jan 8 6:00 PM Manila. May take about 30 min to appear.",
+    "type": "event"
+  },
+  {
+    "id": "d9-202701",
+    "game": "DBD",
+    "title": "Chaos Shuffle",
+    "start": "2027-01-13",
+    "end": "2027-01-20",
+    "desc": "Confirmed Jan 12 to 19 per patch 10.3.2 notes (ET). Starts 11 AM ET Jan 12, so Jan 13 12:00 AM Manila. Verify the in-game timer once it is live.",
+    "type": "event"
+  },
+  {
+    "id": "g4b-202701",
+    "game": "Genshin",
+    "title": "Imaginarium Theater - monthly reset",
+    "start": "2027-01-01",
+    "end": "2027-02-01",
+    "desc": "January cycle, resets at 4 AM Manila on the 1st. Good time to start: Jan 4.",
+    "type": "cycle"
   }
 ]
